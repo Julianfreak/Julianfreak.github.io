@@ -427,18 +427,17 @@
             <p class="eyebrow">Trabajo seleccionado</p>
             <h2 id="projects-title">Proyectos destacados.</h2>
           </div>
-          <p>Proyectos personales que exploran distintas partes del desarrollo de software, desde la lógica de negocio hasta la infraestructura.</p>
+          <p>Una selección de los proyectos que tengo fijados en GitHub: backend, procesamiento asíncrono y desarrollo frontend.</p>
         </div>
         <div class="project-grid">
           <article class="project-card">
             <div class="project-top">
-              <span class="project-type">Backend · Sistemas distribuidos</span>
-              <a class="project-link" href="https://github.com/Julianfreak/event-notifier" target="_blank" rel="noopener noreferrer" aria-label="Ver Event Notifier en GitHub">↗</a>
+              <span class="project-type">Backend · Inventario</span>
+              <a class="project-link" href="https://github.com/Julianfreak/micro-test" target="_blank" rel="noopener noreferrer" aria-label="Ver micro-test en GitHub">↗</a>
             </div>
-            <h3>Event Notifier</h3>
-            <p>Servicio de notificaciones asíncronas con API REST y workers. Incluye colas durables, reintentos, idempotencia, dead-letter queue y métricas.</p>
-            <div class="tags"><span class="tag">Go</span><span class="tag">RabbitMQ</span><span class="tag">Redis</span><span class="tag">Prometheus</span><span class="tag">Docker</span></div>
-            <p class="project-note"><strong>Nota:</strong> el despacho a proveedores externos reales aún no está implementado.</p>
+            <h3>micro-test</h3>
+            <p>Microservicio de inventario desarrollado en Go, pensado como base para construir servicios HTTP con persistencia, validación, pruebas automatizadas y ejecución reproducible.</p>
+            <div class="tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">REST API</span><span class="tag">Docker</span></div>
           </article>
           <article class="project-card">
             <div class="project-top">
@@ -446,27 +445,45 @@
               <a class="project-link" href="https://github.com/Julianfreak/Goallet-api" target="_blank" rel="noopener noreferrer" aria-label="Ver Goallet API en GitHub">↗</a>
             </div>
             <h3>Goallet API</h3>
-            <p>Motor transaccional para billetera digital. Implementa operaciones financieras, registro de movimientos, idempotencia y procesamiento de eventos.</p>
-            <div class="tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span><span class="tag">JWT</span><span class="tag">Prometheus</span></div>
+            <p>Motor transaccional para billetera digital desarrollado en Go, con arquitectura hexagonal (Ports and Adapters) y principios de Clean Code.</p>
+            <div class="tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">RabbitMQ</span><span class="tag">Arquitectura hexagonal</span></div>
           </article>
           <article class="project-card">
             <div class="project-top">
-              <span class="project-type">Backend · Gestión de inventario</span>
-              <a class="project-link" href="https://github.com/Julianfreak/micro-test" target="_blank" rel="noopener noreferrer" aria-label="Ver Micro-Test Inventory API en GitHub">↗</a>
+              <span class="project-type">Backend · Finanzas</span>
+              <a class="project-link" href="https://github.com/Julianfreak/Wallet--Engine" target="_blank" rel="noopener noreferrer" aria-label="Ver Wallet Engine en GitHub">↗</a>
             </div>
-            <h3>Micro-Test Inventory API</h3>
-            <p>Microservicio de inventario con API REST, persistencia, autenticación, documentación OpenAPI y una interfaz web para administrar artículos.</p>
-            <div class="tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">Docker Compose</span><span class="tag">OpenAPI</span></div>
+            <h3>Wallet--Engine</h3>
+            <p>Motor de billetera digital desarrollado en Go, diseñado para procesar transacciones financieras de forma segura y atómica con PostgreSQL.</p>
+            <div class="tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">Transacciones</span><span class="tag">Clean Architecture</span></div>
           </article>
           <article class="project-card">
             <div class="project-top">
-              <span class="project-type">Aplicación web · PHP</span>
-              <a class="project-link" href="https://github.com/Julianfreak/barbershop" target="_blank" rel="noopener noreferrer" aria-label="Ver BuzzCut BarberShop en GitHub">↗</a>
+              <span class="project-type">Frontend · Billetera digital</span>
+              <a class="project-link" href="https://github.com/Julianfreak/client_wallet_engine" target="_blank" rel="noopener noreferrer" aria-label="Ver client_wallet_engine en GitHub">↗</a>
             </div>
-            <h3>BuzzCut BarberShop</h3>
-            <p>Aplicación web de gestión para barbería, con autenticación por roles y registro de ventas respaldado por una base de datos relacional.</p>
-            <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">Docker</span></div>
-            <p class="project-note"><strong>Estado:</strong> proyecto de aprendizaje; algunos módulos aún requieren integración.</p>
+            <h3>client_wallet_engine</h3>
+            <p>Frontend desarrollado con React para la aplicación de billetera digital Wallet Engine.</p>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Frontend</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Backend · Sistemas distribuidos</span>
+              <a class="project-link" href="https://github.com/Julianfreak/event-notifier" target="_blank" rel="noopener noreferrer" aria-label="Ver event-notifier en GitHub">↗</a>
+            </div>
+            <h3>event-notifier</h3>
+            <p>Motor de procesamiento asíncrono de eventos y notificaciones de alta concurrencia, desarrollado en Go con arquitectura hexagonal.</p>
+            <div class="tags"><span class="tag">Go</span><span class="tag">RabbitMQ</span><span class="tag">Redis</span><span class="tag">Prometheus</span></div>
+            <p class="project-note"><strong>Nota:</strong> el despacho a proveedores externos reales aún no está implementado.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Frontend · Juego web</span>
+              <a class="project-link" href="https://github.com/Julianfreak/snake-game" target="_blank" rel="noopener noreferrer" aria-label="Ver snake-game en GitHub">↗</a>
+            </div>
+            <h3>snake-game</h3>
+            <p>Juego Snake clásico con una estética moderna, contenerizado con Docker y desplegado en AWS usando S3 y CloudFront.</p>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">Docker</span><span class="tag">AWS S3</span><span class="tag">CloudFront</span></div>
           </article>
         </div>
         <p class="project-note">Más proyectos y código disponible en <a href="https://github.com/Julianfreak?tab=repositories" target="_blank" rel="noopener noreferrer">mi perfil de GitHub</a>.</p>

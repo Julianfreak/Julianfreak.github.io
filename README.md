@@ -1,15 +1,22 @@
 # Portafolio de Julian
 
-Sitio personal estático para GitHub Pages, construido con HTML, CSS y JavaScript sin frameworks ni dependencias de build.
+Portafolio personal de desarrollo de software, con proyectos de backend, sistemas distribuidos y desarrollo web.
 
-## Publicación en GitHub Pages
+**Sitio web:** [julianfreak.github.io](https://julianfreak.github.io/)
 
-1. Confirma que `index.html` y `README.md` estén subidos al repositorio público `Julianfreak/Julianfreak.github.io` en la rama `main`.
-2. Abre **Settings → Pages dentro del repositorio** (no la configuración general del perfil).
-3. En **Build and deployment**, elige **Deploy from a branch**.
-4. Selecciona la rama `main` y la carpeta `/(root)`; haz clic en **Save**.
-5. Espera a que termine el despliegue y visita <https://julianfreak.github.io/>.
+## Proyectos destacados
 
-Si en Pages solo aparece **Add a verified domain**, estás en la configuración del perfil. Esa opción sirve para verificar un dominio personalizado y no es necesaria para publicar este sitio.
+- [micro-test](https://github.com/Julianfreak/micro-test): microservicio de inventario desarrollado en Go.
+- [Goallet API](https://github.com/Julianfreak/Goallet-api): motor transaccional para billetera digital en Go.
+- [Wallet--Engine](https://github.com/Julianfreak/Wallet--Engine): billetera digital con Go y PostgreSQL.
+- [client_wallet_engine](https://github.com/Julianfreak/client_wallet_engine): frontend en React para una billetera digital.
+- [event-notifier](https://github.com/Julianfreak/event-notifier): procesamiento asíncrono de eventos y notificaciones con Go.
+- [snake-game](https://github.com/Julianfreak/snake-game): juego web desplegado en AWS con S3 y CloudFront.
 
-Los cambios en `index.html` se publican desde la raíz del repositorio cada vez que se actualiza la rama `main`.
+## Tecnologías
+
+Go, PHP, Python, JavaScript, React, HTML, CSS, PostgreSQL, MySQL, Oracle, Redis, RabbitMQ, Docker, Git y Linux.
+
+## Implementación
+
+El sitio está construido con HTML, CSS y JavaScript, sin frameworks ni dependencias de compilación. GitHub Pages publica `index.html` desde la raíz de la rama `main`.
